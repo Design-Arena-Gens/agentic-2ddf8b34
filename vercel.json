@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "functions": {
+    "app/api/**/route.ts": {
+      "maxDuration": 30,
+      "memory": 512
+    }
+  },
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/(.*)", "dest": "/" }
+  ]
+}
